@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "711811858979",
+    "project_id": "live-queue-bfd4c",
+    "storage_bucket": "live-queue-bfd4c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:711811858979:android:69afd4cbd6b34c1e856796",
+        "android_client_info": {
+          "package_name": "com.example.flutter_clean_starter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAZgJICXkWxwdRAe2HrlNgr9ii3cMp07mw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
